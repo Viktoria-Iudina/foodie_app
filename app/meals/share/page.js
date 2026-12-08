@@ -1,23 +1,10 @@
+'use client';
+
 import ImagePicker from '@/components/meals/image-picker';
 import classes from './page.module.css';
+import { shareMeal } from '@/lib/actions';
 
 export default function ShareMealPage() {
-
-  async function shareMeal(formData) {
-    'use server';
-
-    const mealData = {
-      author: formData.get('name'),
-      email: formData.get('email'),
-      title: formData.get('title'),
-      summary: formData.get('summary'),
-      instructions: formData.get('instructions'),
-      image: formData.get('image'),
-    };
-
-    console.log(mealData);
-  }
-
   return (
     <>
       <header className={classes.header}>
