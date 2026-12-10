@@ -4,9 +4,9 @@ import MealItem from './meal-item';
 export default function MealsGrid({ meals }) {
   return (
     <ul className={classes.meals}>
-      {meals.map(meal => 
+      {meals.map((meal, index) => 
         <li key={meal.id}>
-          <MealItem {...meal} />
+          <MealItem {...meal} isFirst={index === 0} />
         </li>) }
     </ul>
   )
