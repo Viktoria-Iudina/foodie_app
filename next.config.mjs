@@ -10,7 +10,12 @@ const nextConfig = {
   reactCompiler: true,
   turbopack: {
     root: __dirname,
-  },
+  }, 
+  experimental: {
+    serverActions: {
+      bodySizeLimit: '5mb',
+    }
+  }
 };
 
 export default nextConfig;

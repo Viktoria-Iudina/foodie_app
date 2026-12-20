@@ -8,11 +8,20 @@ export default function ImagePicker({ label, name }) {
   const [pickedImage, setPickedImage] = useState();
   const imageInputRef = useRef();
 
+  const MAX_SIZE = 2 * 1024 * 1024;
+
   function handleImageChange(event) {
     const file = event.target.files[0];
+    console.log(file.size);
 
     if (!file) {
       setPickedImage(null);
+      return;
+    }
+
+    if (file.size > MAX_SIZE) {
+      alert('Image is too large (max 2 MB).');
+      event.target.value = '';
       return;
     }
 
