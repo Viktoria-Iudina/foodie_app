@@ -5,6 +5,11 @@ import { getAllMeals } from '@/lib/meals';
 
 import MealsGrid from '@/components/meals/meals-grid';
 
+export const metadata = {
+  title: 'All Meals',
+  description: 'Explore a variety of delicious meals shared by our community. Find your next favorite recipe and enjoy cooking!',
+};
+
 async function Meals() {
   const meals = await getAllMeals();
   return <MealsGrid meals={meals} />;
