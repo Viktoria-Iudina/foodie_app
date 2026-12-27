@@ -1,5 +1,6 @@
 .header {
   display: flex;
+  align-items: center;
   gap: 3rem;
   margin: 3rem auto;
   width: 90%;
@@ -9,67 +10,92 @@
 .slideshow {
   width: 40rem;
   height: 25rem;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
 }
 
 .hero {
-  color: #ddd6cb;
-  font-size: 1.5rem;
+  color: var(--muted);
+  font-size: 1.4rem;
 }
 
 .hero h1 {
-  font-size: 2rem;
-  font-weight: 900;
-  font-family: 'Montserrat', sans-serif;
-  letter-spacing: 0.10rem;
-  text-transform: uppercase;
-  background: linear-gradient(90deg, #f9572a, #ffc905);
+  margin: 0 0 1rem;
+  font-size: 3.25rem;
+  line-height: 1.05;
+  background: var(--gradient);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
+.hero p {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.05;
+}
+
 .cta {
-  font-size: 1.5rem;
   display: flex;
-  gap: 1rem;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 1.2rem;
 }
 
 .cta a {
   display: inline-block;
   margin-top: 1rem;
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
-  background: linear-gradient(90deg, #f9572a, #ff9b05);
-  color: #ffffff;
-  font-weight: bold;
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 700;
   text-decoration: none;
+  box-shadow: 0 8px 20px rgba(240, 33, 110, 0.3);
+  transition: transform 0.2s;
 }
 
 .cta a:hover,
 .cta a:active {
-  background: linear-gradient(90deg, #fd4715, #f9b241);
+  background: var(--gradient-hover);
+  transform: translateY(-2px);
 }
 
 .cta a:first-child {
   background: transparent;
-  font-weight: normal;
-  color: #ff9b05;
+  box-shadow: none;
+  color: var(--pink);
   padding-left: 0;
+  padding-right: 0;
 }
 
 .cta a:first-child:hover,
 .cta a:first-child:active {
   background: transparent;
-  color: #f9b241;
+  color: var(--coral);
+  transform: none;
 }
 
 .section {
   display: flex;
   flex-direction: column;
-  color: #ddd6cb;
-  font-size: 1.5rem;
+  color: var(--muted);
+  font-size: 1.4rem;
   max-width: 50rem;
   width: 90%;
   margin: 2rem auto;
   text-align: center;
+}
+
+.section h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+  background: var(--gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

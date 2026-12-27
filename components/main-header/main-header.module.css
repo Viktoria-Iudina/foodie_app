@@ -26,7 +26,8 @@
   justify-content: center;
   gap: 1.2rem;
   text-decoration: none;
-  color: #ddd6cb;
+  color: var(--ink);
+  font-family: 'Montserrat', sans-serif;
   font-weight: 900;
   letter-spacing: 0.08rem;
   text-transform: uppercase;

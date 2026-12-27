@@ -1,3 +1,7 @@
+.picker {
+  position: relative;
+}
+
 .controls {
   display: flex;
   align-items: flex-start;
@@ -6,8 +10,7 @@
 }
 
 .picker .input {
-  /* display: none; */
-    position: absolute;
+  position: absolute;
   width: 1px;
   height: 1px;
   opacity: 0;
@@ -17,33 +20,38 @@
 
 .picker .button {
   border: 0;
-  padding: 0.5rem 1.5rem;
-  background: #a4abb9;
-  border-radius: 2px;
-  cursor: pointer;
+  padding: 0.6rem 1.5rem;
+  background: rgba(240, 33, 110, 0.1);
+  color: var(--pink);
   font: inherit;
+  font-weight: 700;
+  border-radius: 999px;
+  cursor: pointer;
 }
 
 .picker .button:hover,
 .picker .button:focus {
-  background: #b3b9c6;
+  background: rgba(240, 33, 110, 0.18);
 }
 
 .preview {
   width: 10rem;
   height: 10rem;
-  border: 2px solid #a4abb9;
+  border: 2px dashed var(--pink);
+  border-radius: 1rem;
+  overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
-  color: #a4abb9;
+  color: var(--muted);
   position: relative;
 }
 
 .preview p {
   margin: 0;
   padding: 1rem;
+  font-size: 1rem;
 }
 
 .preview img {

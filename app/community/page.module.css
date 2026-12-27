@@ -1,6 +1,6 @@
 .header {
-  gap: 3rem;
-  margin: 3rem auto 5rem auto;
+  gap: 2.5rem;
+  margin: 3rem auto 4rem auto;
   width: 90%;
   max-width: 75rem;
   color: #ddd6cb;
@@ -17,28 +17,40 @@
 
 .main {
   width: 90%;
-  max-width: 40rem;
+  max-width: 70rem;
   margin: 0 auto;
   text-align: center;
 }
 
+.header { color: var(--muted); }
+.main h2 { color: var(--ink); }
+.perks p { color: var(--ink); }
+.perks li { margin-bottom: 3rem; }
+
 .main h2 {
   font-size: 2rem;
   margin-bottom: 3rem;
-  color: #ddd6cb;
+  background: linear-gradient(90deg, #f9572a, #ff8a05);
+  background-clip: text;
+  font-weight: 900;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .perks {
   list-style: none;
   margin: 3rem 0;
   padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
 }
 
 .perks li {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .perks img {
@@ -48,8 +60,8 @@
 }
 
 .perks p {
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: bold;
   margin: 0;
-  color: #ddd6cb;
+  letter-spacing: -0.02em;
 }
